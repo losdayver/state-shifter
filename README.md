@@ -32,15 +32,20 @@ const shifter = new StateShifter<AppMachine>("idle", transitionGraph, {
     onEnter: () => console.log("Idle"),
   },
   loading: {
-    onEnter: () => console.log("Loading"),
+    onEnter: () => {
+      console.log("Loading...");
+      setTimeout(() => {
+        void shifter.shiftTo("ready");
+      }, 2000);
+    },
   },
   ready: {
     onEnter: () => console.log("Ready"),
   },
-});
+}, false);
 
+await shifter.start();
 await shifter.shiftTo("loading");
-await shifter.shiftTo("ready");
 ```
 
 ## API
