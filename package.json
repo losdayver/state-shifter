@@ -1,6 +1,6 @@
 {
   "name": "state-shifter",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Simple package to manage your state like an FSM would",
   "repository": {
     "type": "git",
