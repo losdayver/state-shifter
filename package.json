@@ -2,6 +2,10 @@
   "name": "state-shifter",
   "version": "1.0.0",
   "description": "Simple package to manage your state like an FSM would",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/losdayver/state-shifter"
+  },
   "main": "./dist/cjs/index.js",
   "module": "./dist/esm/index.js",
   "types": "./types/index.d.ts",
